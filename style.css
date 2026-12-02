@@ -5,9 +5,31 @@ body {
     justify-content: center;
     align-items: center;
     padding: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+
 }
 .card{
     background: #F8F8F8;
     border-radius: 16px;
     padding: 32px;
+}
+.card__link{
+    color: #E206CC;
+    text-decoration: none;
+}
+.card__name{
+    font-size: 36px;
+  
+    font-weight: 400;
+    margin: 0;
+}
+.card__position{
+    font-style: italic;
+    font-size: 18px;
+    margin: 0;
+    color: F35E5E;
+}
+.card__description {
+    line-height: 22px;
+    margin: 0;
 }
