@@ -1,5 +1,5 @@
 body {
-    background: #2C2141;
+    background: linear-gradient(180deg in oklch, oklch(58.66% 0.2094 265.08) 0.0%, oklch(63.39% 0.1929 277.76) 20.0%, oklch(62.99% 0.1819 309.46) 40.0%, oklch(60.24% 0.2163 349.62) 60.0%, oklch(61.42% 0.2494 25.56) 80.0%, oklch(63.39% 0.2483 30.81) 100.0%);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -24,6 +24,9 @@ body {
 .card__info{
     flex-basis: 380px;
     flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
 }
 .card__link{
     color: #E206CC;
@@ -44,4 +47,7 @@ body {
 .card__description {
     line-height: 22px;
     margin: 0;
+}
+.special{
+    color: orange;
 }
