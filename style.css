@@ -12,6 +12,18 @@ body {
     background: #F8F8F8;
     border-radius: 16px;
     padding: 32px;
+    flex-basis: 616px;
+}
+.card__content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+.card__info{
+    flex-basis: 380px;
+    flex-grow: 1;
 }
 .card__link{
     color: #E206CC;
